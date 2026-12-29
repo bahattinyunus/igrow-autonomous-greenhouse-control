@@ -1,8 +1,5 @@
 # [AAAI2022] iGrow: A Smart Agriculture Solution to Autonomous Greenhouse Control
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 iGrow is a smart agriculture solution, for autonomous greenhouse control.
 
 ![GitHub](https://img.shields.io/github/license/bahattinyunus/iGrow)
